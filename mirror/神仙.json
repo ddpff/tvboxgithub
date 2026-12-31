@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/sx.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/sx.jar",
   "wallpaper": "./bizhi.php",
   "warningText": "神仙影视完全免费，切勿付费购买!",
   "lives": [

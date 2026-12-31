@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/top98_1.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/top98_1.jar",
   "lives": [
     {
       "name": "直播",

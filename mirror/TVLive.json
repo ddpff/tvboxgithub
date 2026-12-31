@@ -13,7 +13,7 @@
     {
       "name": "综合直播-本地",
       "type": 0,
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/lives/ds65_tv1288_xyz_index.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/lives/ds65_tv1288_xyz_index.txt",
       "playerType": 2,
       "group": "",
       "logo": "",
@@ -477,5 +477,5 @@
       "epg": ""
     }
   ],
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/ttkx_spider.jar"
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/ttkx_spider.jar"
 }

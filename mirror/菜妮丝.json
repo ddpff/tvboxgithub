@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-7.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/spider-7.jar",
   "wallpaper": "https://tuapi.eees.cc/api.php?category=fengjing&type=302",
   "sites": [
     {

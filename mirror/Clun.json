@@ -1516,5 +1516,5 @@
   "disabled_wallpaper": "./img/0.jpg",
   "wallpaper": "./img/0.jpg",
   "logo": "./img/pg.gif",
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/pg-2.jar"
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/pg-2.jar"
 }

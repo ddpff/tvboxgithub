@@ -24,7 +24,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CDN_PREFIX = 'https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/'
+CDN_PREFIX = 'https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/'
 
 
 def strip_comments(t):

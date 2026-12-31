@@ -229,7 +229,7 @@
     "哔哩",
     "芒果"
   ],
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/资源包1.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/资源包1.jar",
   "wallpaper": "https://api.yimian.xyz/img?type=wallpaper",
   "ijk": [
     {

@@ -1,6 +1,6 @@
 {
   "wallpaper": "https://wp.upx8.com/api.php",
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/xyq_spider.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/xyq_spider.jar",
   "lives": [
     {
       "name": "本地live文件",

@@ -40,7 +40,7 @@ TVBOX_KEYS = ('sites', 'spider', 'lives', 'parses', 'urls', 'storeHouse', 'wallp
 
 # 本仓库 CDN 前缀。指向本仓库自身的地址不做存在性检测
 # （本地改了要推送后远端才有，检测它只会误报失效）。
-CDN_PREFIX = 'https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/'
+CDN_PREFIX = 'https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/'
 
 
 def is_own_repo_url(url):

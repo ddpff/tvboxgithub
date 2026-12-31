@@ -34,7 +34,7 @@ tvbox/
 把下面地址填进 TVBox「仓库」即可：
 
 ```
-https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/D.json
+https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/D.json
 ```
 
 ### 层级说明（重要）

@@ -1,6 +1,6 @@
 {
   "logo": "https://6474.kstore.space/tvbox/img/logo.png",
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-18.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/spider-18.jar",
   "lives": [
     {
       "name": "百宝箱箱",

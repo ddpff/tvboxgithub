@@ -21,8 +21,7 @@ from check_sources import classify
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAIN_URL = 'https://7337.kstore.vip/xw/lib/综合直播.txt'
-SPIDER = ('https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/'
-          'tvbox/raw/master/mirror/spiders/ttkx_spider.jar')
+SPIDER = 'https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/ttkx_spider.jar'
 
 CMT = re.compile(r'^\s*(//|#).*$', re.M)
 DANG = re.compile(r',(\s*[\]\}])')

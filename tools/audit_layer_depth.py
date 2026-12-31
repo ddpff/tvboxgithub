@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36'
 TIMEOUT = 25
 WORKERS = 12
-CDN_PREFIX = 'https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/'
+CDN_PREFIX = 'https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/'
 
 _ctx = ssl.create_default_context()
 _ctx.check_hostname = False

@@ -5,55 +5,55 @@
   "urls": [
     {
       "name": "⚡DXAWI/Ray",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/DXAWIRay.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/DXAWIRay.json"
     },
     {
       "name": "⚔️英雄",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/英雄.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/英雄.json"
     },
     {
       "name": "🌟G神配置",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/G神配置.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/G神配置.json"
     },
     {
       "name": "🚀俊佬",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/俊佬.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/俊佬.json"
     },
     {
       "name": "😄天天开心",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/天天开心.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/天天开心.json"
     },
     {
       "name": "📦小盒子",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/小盒子.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/小盒子.json"
     },
     {
       "name": "🍚小米",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/小米.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/小米.json"
     },
     {
       "name": "🐟摸鱼4K",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/摸鱼儿.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/摸鱼儿.json"
     },
     {
       "name": "🐠木鱼",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/木鱼.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/木鱼.json"
     },
     {
       "name": "👴老刘备",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/老刘备.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/老刘备.json"
     },
     {
       "name": "🐼肥猫",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/肥猫.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/肥猫.json"
     },
     {
       "name": "🌸香雅情",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/香雅情.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/香雅情.json"
     },
     {
       "name": "☁️高天流云",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高天流云.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/高天流云.json"
     }
   ]
 }

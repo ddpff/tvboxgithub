@@ -11,7 +11,7 @@ from urllib.parse import urlparse, quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MIRROR = os.path.join(ROOT, 'mirror')
 SPIDERS_DIR = os.path.join(MIRROR, 'spiders')
-CDN = 'https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/'
+CDN = 'https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36'
 TIMEOUT = 25
 ctx = ssl.create_default_context()

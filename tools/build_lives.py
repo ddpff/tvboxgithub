@@ -14,7 +14,7 @@ from urllib.parse import urlparse, quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120'
 TIMEOUT = 20; WORKERS = 12
-CDN_PREFIX = 'https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/'
+CDN_PREFIX = 'https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/'
 ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
 CMT = re.compile(r'^\s*(//|#).*$', re.M)
 DANG = re.compile(r',(\s*[\]\}])')

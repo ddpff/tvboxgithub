@@ -1,7 +1,7 @@
 
 
 {
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/xm_spider.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/xm_spider.jar",
   "warningText": "拒绝内置接口内置接口会崩溃纯开源纯自用",
   "wallpaper": "https://api.fw1028.top/scenery.php?return=img",
   "sites": [

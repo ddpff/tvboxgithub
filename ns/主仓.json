@@ -3,7 +3,7 @@
   "urls": [
     {
       "name": "📺电视直播",
-      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/TVLive.json"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/TVLive.json"
     },
     {
       "name": "☁️Clun",

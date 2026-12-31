@@ -1,7 +1,7 @@
 
 
 {
-  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/myr_spider.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/ddpff/tvboxgithub/master/mirror/spiders/myr_spider.jar",
   "wallpaper": "https://bing.img.run/rand_uhd.php",
   "logo": "https://web.wya6.com/d/moyubu/go/moyuer.gif",
   "warningText": "摸鱼儿：资源来自网络，无盈利纯技术分享！[所有内容仅供学习使用，请勿用于违法及商业用途，请勿付费购买]",
