@@ -1,0 +1,453 @@
+{
+  "说明": "TVBox 接口内容本地快照清单。由 tools/mirror.py 抓取，上游失效时可从这里恢复。",
+  "生成方式": "python3 tools/mirror.py",
+  "注意": "file 为相对仓库根的路径。接口层放 mirror/，仓库层放 sources/。",
+  "mirror": [
+    {
+      "name": "肥猫",
+      "url": "http://肥猫.net/tv",
+      "file": "mirror/肥猫.json"
+    },
+    {
+      "name": "摸鱼4K",
+      "url": "https://play.iptv365.org/摸鱼儿/api.json",
+      "file": "mirror/摸鱼儿.json"
+    },
+    {
+      "name": "香雅情",
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "file": "mirror/香雅情.json"
+    },
+    {
+      "name": "小盒子",
+      "url": "http://xhztv.top/xhz",
+      "file": "mirror/小盒子.json"
+    },
+    {
+      "name": "小米",
+      "url": "https://play.iptv365.org/小米/api.json",
+      "file": "mirror/小米.json"
+    },
+    {
+      "name": "俊佬",
+      "url": "http://home.jundie.top:81/top98.json",
+      "file": "mirror/俊佬.json"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://raw.liucn.cc/box/m.json",
+      "file": "mirror/老刘备.json"
+    },
+    {
+      "name": "木鱼",
+      "url": "https://d.kstore.dev/download/12020/t4.json",
+      "file": "mirror/木鱼.json"
+    },
+    {
+      "name": "天天开心",
+      "url": "https://play.iptv365.org/天天开心/api.json",
+      "file": "mirror/天天开心.json"
+    },
+    {
+      "name": "DXAWI/Ray",
+      "url": "https://dxawi.github.io/0/0.json",
+      "file": "mirror/DXAWIRay.json"
+    },
+    {
+      "name": "高天流云",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "file": "mirror/高天流云.json"
+    },
+    {
+      "name": "G神配置",
+      "url": "https://gitlab.com/gao777520/tvbox-config/raw/main/tvbox.json",
+      "file": "mirror/G神配置.json"
+    },
+    {
+      "name": "☁️高天流云js",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "file": "mirror/高天流云js.json"
+    },
+    {
+      "name": "⚔️英雄(621站)",
+      "url": "https://cdn.githubraw.com/xuexuguang/tvbox_spider/main/tv/kk/heroaku_dtes.json",
+      "file": "mirror/英雄.json"
+    },
+    {
+      "name": "🌊潇洒",
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+      "file": "mirror/潇洒.json"
+    },
+    {
+      "name": "🌸香雅情(代理)",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "file": "mirror/香雅情-2.json"
+    },
+    {
+      "name": "🍚饭太硬(qist)",
+      "url": "https://qist.wyfc.qzz.io/fty.json",
+      "file": "mirror/饭太硬.json"
+    },
+    {
+      "name": "🍯分享001",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/maoystv/6/main/001.json",
+      "file": "mirror/分享001.json"
+    },
+    {
+      "name": "🎬高配置",
+      "url": "https://tvbox-public.gaoops.top/",
+      "file": "mirror/高配置.json"
+    },
+    {
+      "name": "🎬高配置(gitee)",
+      "url": "https://raw.giteeusercontent.com/gaoops404/tvbox-config/raw/main/tvbox.json",
+      "file": "mirror/高配置-2.json"
+    },
+    {
+      "name": "🎭短剧频道",
+      "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
+      "file": "mirror/短剧频道.json"
+    },
+    {
+      "name": "🎲非凡",
+      "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
+      "file": "mirror/非凡.json"
+    },
+    {
+      "name": "🐂Wex",
+      "url": "https://d.kstore.dev/download/9280/wex.json",
+      "file": "mirror/Wex.json"
+    },
+    {
+      "name": "👍挺好(thdjk)",
+      "url": "http://ztha.top/TVBox/thdjk.json",
+      "file": "mirror/挺好.json"
+    },
+    {
+      "name": "👴老刘备(加速)",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
+      "file": "mirror/老刘备-2.json"
+    },
+    {
+      "name": "🧩JSM",
+      "url": "https://qist.wyfc.qzz.io/jsm.json",
+      "file": "mirror/JSM.json"
+    },
+    {
+      "name": "电视直播(本地生成)",
+      "url": "# 本地生成，勿从远端抓取",
+      "file": "mirror/TVLive.json",
+      "本地生成": true
+    },
+    {
+      "name": "Clun",
+      "url": "https://clun.top/box.json",
+      "file": "mirror/Clun.json"
+    },
+    {
+      "name": "高天流云-2",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "file": "mirror/高天流云-2.json"
+    },
+    {
+      "name": "高天流云XYQ",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+      "file": "mirror/高天流云XYQ.json"
+    },
+    {
+      "name": "fish",
+      "url": "https://6800.kstore.vip/fish.json",
+      "file": "mirror/fish.json"
+    },
+    {
+      "name": "寳盒",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+      "file": "mirror/寳盒.json"
+    },
+    {
+      "name": "盒子迷",
+      "url": "https://盒子迷.top/禁止贩卖",
+      "file": "mirror/盒子迷.json"
+    },
+    {
+      "name": "健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "file": "mirror/健康家用.json"
+    },
+    {
+      "name": "王二小",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "file": "mirror/王二小.json"
+    },
+    {
+      "name": "FongMI",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+      "file": "mirror/FongMI.json"
+    },
+    {
+      "name": "老刘备-3",
+      "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json",
+      "file": "mirror/老刘备-3.json"
+    },
+    {
+      "name": "心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "file": "mirror/心魔.json"
+    },
+    {
+      "name": "aowu",
+      "url": "https://9763.kstore.vip/aowu.json",
+      "file": "mirror/aowu.json"
+    },
+    {
+      "name": "FongMI-0825",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json",
+      "file": "mirror/FongMI-0825.json"
+    },
+    {
+      "name": "OK影视",
+      "url": "https://play.iptv365.org/OK/api.json",
+      "file": "mirror/OK影视.json"
+    },
+    {
+      "name": "PG",
+      "url": "https://play.iptv365.org/PG/api.json",
+      "file": "mirror/PG.json"
+    },
+    {
+      "name": "iptv365直播",
+      "url": "https://play.iptv365.org/iptv365/api.json",
+      "file": "mirror/iptv365直播.json"
+    },
+    {
+      "name": "神仙",
+      "url": "http://xhztv.top/dc/神仙/api.json",
+      "file": "mirror/神仙.json"
+    },
+    {
+      "name": "动漫频道",
+      "url": "https://play.iptv365.org/动漫频道/api.json",
+      "file": "mirror/动漫频道.json"
+    },
+    {
+      "name": "南风",
+      "url": "https://play.iptv365.org/南风/api.json",
+      "file": "mirror/南风.json"
+    },
+    {
+      "name": "天微",
+      "url": "https://play.iptv365.org/天微/api.json",
+      "file": "mirror/天微.json"
+    },
+    {
+      "name": "小虎斑",
+      "url": "https://play.iptv365.org/小虎斑/api.json",
+      "file": "mirror/小虎斑.json"
+    },
+    {
+      "name": "少儿频道",
+      "url": "https://play.iptv365.org/少儿频道/api.json",
+      "file": "mirror/少儿频道.json"
+    },
+    {
+      "name": "戏曲音乐",
+      "url": "https://play.iptv365.org/戏曲音乐/api.json",
+      "file": "mirror/戏曲音乐.json"
+    },
+    {
+      "name": "月光",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
+      "file": "mirror/月光.json"
+    },
+    {
+      "name": "欧歌",
+      "url": "https://play.iptv365.org/欧歌/api.json",
+      "file": "mirror/欧歌.json"
+    },
+    {
+      "name": "白嫖",
+      "url": "https://play.iptv365.org/白嫖/api.json",
+      "file": "mirror/白嫖.json"
+    },
+    {
+      "name": "短剧频道-2",
+      "url": "https://play.iptv365.org/短剧频道/api.json",
+      "file": "mirror/短剧频道-2.json"
+    },
+    {
+      "name": "请勿贩卖",
+      "url": "http://zhangqun1818.serv00.net/zq/api.json",
+      "file": "mirror/请勿贩卖.json"
+    },
+    {
+      "name": "骚零",
+      "url": "https://play.iptv365.org/骚零/api.json",
+      "file": "mirror/骚零.json"
+    },
+    {
+      "name": "HG",
+      "url": "https://api.hgyx.vip/hgyx.json",
+      "file": "mirror/HG.json"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://play.iptv365.org/菜妮丝/api.json",
+      "file": "mirror/菜妮丝.json"
+    },
+    {
+      "name": "东篱",
+      "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+      "file": "mirror/东篱.json"
+    },
+    {
+      "name": "苹果CMS",
+      "url": "https://pastebin.com/raw/gtbKvnE1",
+      "file": "mirror/苹果CMS.json"
+    },
+    {
+      "name": "动漫城",
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "file": "mirror/动漫城.json"
+    },
+    {
+      "name": "小鱼干",
+      "url": "http://xhztv.top/dc/小鱼干/api.json",
+      "file": "mirror/小鱼干.json"
+    },
+    {
+      "name": "L佬",
+      "url": "https://android.lushunming.qzz.io/json/index.json",
+      "file": "mirror/L佬.json"
+    },
+    {
+      "name": "真心",
+      "url": "https://www.252035.xyz/z/FongMi.json",
+      "file": "mirror/真心.json"
+    },
+    {
+      "name": "小脑斧",
+      "url": "https://d.kstore.dev/download/6492/xnf/xnf.json",
+      "file": "mirror/小脑斧.json"
+    },
+    {
+      "name": "网盘",
+      "url": "https://gitlab.com/dokiss1/tvbox/-/raw/master/doki-Dx.json",
+      "file": "mirror/网盘.json"
+    },
+    {
+      "name": "香雅情-3",
+      "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "file": "mirror/香雅情-3.json"
+    },
+    {
+      "name": "小米-2",
+      "url": "http://xhztv.top/dc/小米/api.json",
+      "file": "mirror/小米-2.json"
+    },
+    {
+      "name": "饭太硬-2",
+      "url": "http://xhztv.top/dc/饭太硬/api.json",
+      "file": "mirror/饭太硬-2.json"
+    },
+    {
+      "name": "动漫频道-2",
+      "url": "http://xhztv.top/dc/动漫频道/api.json",
+      "file": "mirror/动漫频道-2.json"
+    },
+    {
+      "name": "肥猫-2",
+      "url": "http://xhztv.top/dc/肥猫/api.json",
+      "file": "mirror/肥猫-2.json"
+    },
+    {
+      "name": "心魔-2",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "file": "mirror/心魔-2.json"
+    },
+    {
+      "name": "少儿频道-2",
+      "url": "http://xhztv.top/dc/少儿频道/api.json",
+      "file": "mirror/少儿频道-2.json"
+    },
+    {
+      "name": "Wex-2",
+      "url": "https://9280.kstore.space/wex.json",
+      "file": "mirror/Wex-2.json"
+    },
+    {
+      "name": "FongMI-2",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+      "file": "mirror/FongMI-2.json"
+    },
+    {
+      "name": "高天流云js-2",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "file": "mirror/高天流云js-2.json"
+    },
+    {
+      "name": "高天流云XYQ-2",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+      "file": "mirror/高天流云XYQ-2.json"
+    },
+    {
+      "name": "高天流云js-3",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "file": "mirror/高天流云js-3.json"
+    },
+    {
+      "name": "yydfys",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json",
+      "file": "mirror/yydfys.json"
+    },
+    {
+      "name": "饭太硬-3",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/fty.json",
+      "file": "mirror/饭太硬-3.json"
+    },
+    {
+      "name": "JSM-2",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "file": "mirror/JSM-2.json"
+    },
+    {
+      "name": "潇洒-2",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
+      "file": "mirror/潇洒-2.json"
+    },
+    {
+      "name": "潇洒-3",
+      "url": "https://play.iptv365.org/潇洒/api.json",
+      "file": "mirror/潇洒-3.json"
+    },
+    {
+      "name": "香雅情-4",
+      "url": "https://play.iptv365.org/香雅情/api.json",
+      "file": "mirror/香雅情-4.json"
+    },
+    {
+      "name": "饭太硬-4",
+      "url": "https://play.iptv365.org/饭太硬/api.json",
+      "file": "mirror/饭太硬-4.json"
+    },
+    {
+      "name": "分享001-2",
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json",
+      "file": "mirror/分享001-2.json"
+    },
+    {
+      "name": "王二小-2",
+      "url": "https://play.iptv365.org/王二小/api.json",
+      "file": "mirror/王二小-2.json"
+    },
+    {
+      "name": "肥猫-3",
+      "url": "https://play.iptv365.org/肥猫/api.json",
+      "file": "mirror/肥猫-3.json"
+    },
+    {
+      "name": "菜妮丝-2",
+      "url": "http://liucn.cc/box/dc/lns/lns.json",
+      "file": "mirror/菜妮丝-2.json"
+    }
+  ]
+}

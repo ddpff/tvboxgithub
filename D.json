@@ -1,0 +1,32 @@
+{
+  "storeHouse": [
+    {
+      "sourceName": "⭐主仓🍭",
+      "sourceUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/sources/主仓.txt"
+    },
+    {
+      "sourceName": "🪞本地镜像仓🍭",
+      "sourceUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/sources/镜像仓.txt"
+    },
+    {
+      "sourceName": "📚️DL主仓🍭",
+      "sourceUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/sources/DL主仓.json"
+    },
+    {
+      "sourceName": "📦其他主仓🍭",
+      "sourceUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/sources/其他主仓.json"
+    },
+    {
+      "sourceName": "🔄备份仓🍭",
+      "sourceUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/sources/备份仓.json"
+    },
+    {
+      "sourceName": "🧰noimank多仓🍭",
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/noimank/tvbox/main/tvboxmuti.json"
+    },
+    {
+      "sourceName": "📚️多多本地仓🍭",
+      "sourceUrl": "clan://localhost/tvbox/duo.json"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-2.jar",
+  "wallpaper": "https://深色壁纸.xxooo.cf/",
+  "sites": [
+    {
+      "key": "TV直播test",
+      "name": "TV直播test",
+      "type": 3,
+      "api": "http://ttkx.live:55/lib/drpy_libs/drpy2.min.js",
+      "searchable": 1,
+      "quicksearch": 1,
+      "filterable": 1,
+      "order num": 87,
+      "ext": "http://ttkx.live:55/lib/好趣网.js"
+    },
+    {
+      "key": "可欣直播",
+      "name": "📺︎可欣直播",
+      "type": 3,
+      "api": "http://ttkx.live:55/lib/sdtv.js",
+      "ext": "http://ttkx.live:55/lib/kxzb1.txt",
+      "jar": "http://ttkx.live:55/lib/sdtv.jar"
+    },
+    {
+      "key": "聚短视频js",
+      "name": "📽┃️聚短┃视频",
+      "type": 3,
+      "api": "./api/drpy2.min.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "ext": "./js/短视频.js"
+    },
+    {
+      "key": "drpy_js_310直播",
+      "name": "🏀┃体育┃直播",
+      "type": 3,
+      "api": "./api/drpy2.min.js",
+      "changeable": 0,
+      "gridview": 3,
+      "style": {
+        "type": "list"
+      },
+      "ext": "./js/310直播.js"
+    }
+  ],
+  "logo": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1716545739254/fc1b89e152cd4aa28d295107cb6c56c9.gif",
+  "lives": [
+    {
+      "name": "LIVE",
+      "type": 0,
+      "url": "https://live.iptv365.org/live.txt",
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
+    },
+    {
+      "name": "DIYP",
+      "type": 0,
+      "url": "http://iptv.diyp.site/diyp.php",
+      "ua": "okhttp/3.15",
+      "epg": "http://iptv.52sw.top:668/?ch={name}&date={date}"
+    },
+    {
+      "name": "油管电视",
+      "type": 0,
+      "url": "./lives/YouTube.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
+  ]
+}

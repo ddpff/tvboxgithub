@@ -1,0 +1,11 @@
+{
+  "说明": "本地镜像的直播频道表（txt/m3u）",
+  "生成方式": "python3 tools/mirror_lives.py",
+  "lives": [
+    {
+      "name": "综合直播",
+      "url": "https://ds65.tv1288.xyz",
+      "file": "mirror/lives/ds65_tv1288_xyz_index.txt"
+    }
+  ]
+}

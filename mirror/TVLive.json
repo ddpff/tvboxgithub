@@ -1,0 +1,481 @@
+{
+  "sites": [],
+  "lives": [
+    {
+      "name": "综合直播",
+      "type": 0,
+      "url": "https://7337.kstore.vip/xw/lib/综合直播.txt",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "综合直播-本地",
+      "type": 0,
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/lives/ds65_tv1288_xyz_index.txt",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "BigBigGrandG",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "BurningC4",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "B站直播",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "EPG直播",
+      "type": 0,
+      "url": "http://gh-proxy.org/https://raw.githubusercontent.com/Wirili/IPTV/main/live.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "FMM_IPV6",
+      "type": 0,
+      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "Free-TV",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "Guovin",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "Guovin-2",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "Guovin-3",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "Kimentanm-2",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "Kimentanm-3",
+      "type": 0,
+      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "LIVE",
+      "type": 0,
+      "url": "https://live.iptv365.org/live.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
+    },
+    {
+      "name": "YY轮播",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "YanG-2",
+      "type": 0,
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "YanG-3",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "YueChan",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "YueChan-2",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/IPTV.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "ZBDS",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.txt",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "ZBDS-2",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "ZBDS-3",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv6.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "ZBDS-4",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv6.txt",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "develop202",
+      "type": 0,
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "gambiarras",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "iptv-org",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "iptv-org-TW",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "live",
+      "type": 0,
+      "url": "http://xhztv.top/xhz/live.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "http://diyp.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "migu",
+      "type": 0,
+      "url": "https://develop202.github.io/migu_video/interface.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+    },
+    {
+      "name": "mlzlzj",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/mlzlzj/TV/main/output/result.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "suxuang",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "suxuang-2",
+      "type": 0,
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "suxuang-3",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "suxuang-4",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "vamoschuck",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/vamoschuck/TV/main/M3U",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "南风直播源",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "斗鱼一起看",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "歌手直播",
+      "type": 0,
+      "url": "https://mgtv.ottiptv.cc/mglist.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "测试",
+      "type": 0,
+      "url": "https://epg.pw/test_channels.m3u",
+      "playerType": 1,
+      "group": "心魔"
+    },
+    {
+      "name": "游魂",
+      "type": 0,
+      "url": "https://www.iyouhun.com/tv/zb",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "电S家",
+      "type": 0,
+      "url": "https://dsj-1312694395.cos.ap-guangzhou.myqcloud.com/dsj10.1.txt",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "电视直播",
+      "type": 0,
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "简单TV",
+      "type": 0,
+      "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "综合直播-3",
+      "type": 0,
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "范明明(IPV6)-2",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "范明明（需开启V6网络）",
+      "type": 0,
+      "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "虎牙一起看",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "playerType": 2,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "💕分享者直播3",
+      "type": 0,
+      "url": "http://lisha521.dynv6.net.fh4u.org/tv.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "💕分享者直播4",
+      "type": 0,
+      "url": "http://lisha521.dynv6.net.fh4u.org/iptv.txt",
+      "playerType": 2,
+      "group": "",
+      "logo": "https://epg.iill.top/logo/{name}.png",
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
+    },
+    {
+      "name": "💕分享者直播5",
+      "type": 0,
+      "url": "http://lisha521.dynv6.net.fh4u.org/hlj.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png",
+      "epg": "http://127.0.0.1:10079/p/0/proxy/http://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "💕分享者直播7",
+      "type": 0,
+      "url": "http://lisha521.dynv6.net.fh4u.org/live.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "💖分享者直播",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    },
+    {
+      "name": "💖分享者直播-2",
+      "type": 0,
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt",
+      "playerType": 1,
+      "group": "",
+      "logo": "",
+      "epg": ""
+    }
+  ],
+  "spider": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/ttkx_spider.jar"
+}

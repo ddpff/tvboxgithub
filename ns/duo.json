@@ -1,0 +1,17 @@
+// 备用仓库索引：指向主仓 / 镜像仓 / 备份仓。
+{
+  "storeHouse": [
+    {
+      "sourceName": "⭐主仓",
+      "sourceUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/sources/主仓.txt"
+    },
+    {
+      "sourceName": "🪞本地镜像仓",
+      "sourceUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/sources/镜像仓.txt"
+    },
+    {
+      "sourceName": "🔄备份仓",
+      "sourceUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/sources/备份仓.txt"
+    }
+  ]
+}

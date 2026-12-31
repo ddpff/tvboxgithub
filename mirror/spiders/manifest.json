@@ -1,0 +1,408 @@
+{
+  "说明": "本地镜像的 spider 包清单",
+  "生成方式": "python3 tools/mirror_spiders.py",
+  "spiders": [
+    {
+      "name": "spider:20d9be9e-6e7e-4810-b28a-5be787f56862.png",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/20d9be9e-6e7e-4810-b28a-5be787f56862.png",
+      "file": "mirror/spiders/20d9be9e-6e7e-4810-b28a-5be787f56862.png",
+      "size": 22979
+    },
+    {
+      "name": "spider:354761303_2_1798397097418.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/354761303_2_1798397097418.jar",
+      "file": "mirror/spiders/354761303_2_1798397097418.jar",
+      "size": 3609054
+    },
+    {
+      "name": "spider:8c3038c1f362ca21a4420512ef464c4d.jpg",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/8c3038c1f362ca21a4420512ef464c4d.jpg",
+      "file": "mirror/spiders/8c3038c1f362ca21a4420512ef464c4d.jpg",
+      "size": 1117932
+    },
+    {
+      "name": "spider:HeChengChaXiu.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/HeChengChaXiu.jar",
+      "file": "mirror/spiders/HeChengChaXiu.jar",
+      "size": 1107247
+    },
+    {
+      "name": "spider:XYQ.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/XYQ.jar",
+      "file": "mirror/spiders/XYQ.jar",
+      "size": 393490
+    },
+    {
+      "name": "spider:Yoursmile.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/Yoursmile.jar",
+      "file": "mirror/spiders/Yoursmile.jar",
+      "size": 909588
+    },
+    {
+      "name": "spider:aidaox.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/aidaox.jar",
+      "file": "mirror/spiders/aidaox.jar",
+      "size": 3077538
+    },
+    {
+      "name": "spider:candymuj.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/candymuj.jar",
+      "file": "mirror/spiders/candymuj.jar",
+      "size": 685892
+    },
+    {
+      "name": "spider:custom_spider-2.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/custom_spider-2.jar",
+      "file": "mirror/spiders/custom_spider-2.jar",
+      "size": 1949378
+    },
+    {
+      "name": "spider:custom_spider-3.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/custom_spider-3.jar",
+      "file": "mirror/spiders/custom_spider-3.jar",
+      "size": 266777
+    },
+    {
+      "name": "spider:custom_spider-4.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/custom_spider-4.jar",
+      "file": "mirror/spiders/custom_spider-4.jar",
+      "size": 384714
+    },
+    {
+      "name": "spider:custom_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/custom_spider.jar",
+      "file": "mirror/spiders/custom_spider.jar",
+      "size": 513846
+    },
+    {
+      "name": "spider:dj_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/dj_spider.jar",
+      "file": "mirror/spiders/dj_spider.jar",
+      "size": 635660
+    },
+    {
+      "name": "spider:dokilwss.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/dokilwss.jar",
+      "file": "mirror/spiders/dokilwss.jar",
+      "size": 954430
+    },
+    {
+      "name": "spider:dongli-spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/dongli-spider.jar",
+      "file": "mirror/spiders/dongli-spider.jar",
+      "size": 1133745
+    },
+    {
+      "name": "spider:dxawi_spider",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/dxawi_spider",
+      "file": "mirror/spiders/dxawi_spider",
+      "size": 1074080
+    },
+    {
+      "name": "spider:fan-2.txt",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/fan-2.txt",
+      "file": "mirror/spiders/fan-2.txt",
+      "size": 1407551
+    },
+    {
+      "name": "spider:fan.txt",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/fan.txt",
+      "file": "mirror/spiders/fan.txt",
+      "size": 1113588
+    },
+    {
+      "name": "spider:feimao_spider.png",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/feimao_spider.png",
+      "file": "mirror/spiders/feimao_spider.png",
+      "size": 915337
+    },
+    {
+      "name": "spider:fty-2.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/fty-2.jar",
+      "file": "mirror/spiders/fty-2.jar",
+      "size": 926450
+    },
+    {
+      "name": "spider:fty-3.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/fty-3.jar",
+      "file": "mirror/spiders/fty-3.jar",
+      "size": 672963
+    },
+    {
+      "name": "spider:fty.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/fty.jar",
+      "file": "mirror/spiders/fty.jar",
+      "size": 685819
+    },
+    {
+      "name": "spider:fty0501.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/fty0501.jar",
+      "file": "mirror/spiders/fty0501.jar",
+      "size": 962779
+    },
+    {
+      "name": "spider:gao777520_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/gao777520_spider.jar",
+      "file": "mirror/spiders/gao777520_spider.jar",
+      "size": 1113561
+    },
+    {
+      "name": "spider:gaoops_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/gaoops_spider.jar",
+      "file": "mirror/spiders/gaoops_spider.jar",
+      "size": 1113561
+    },
+    {
+      "name": "spider:myr_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/myr_spider.jar",
+      "file": "mirror/spiders/myr_spider.jar",
+      "size": 1114592
+    },
+    {
+      "name": "spider:okjpg.txt",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/okjpg.txt",
+      "file": "mirror/spiders/okjpg.txt",
+      "size": 697382
+    },
+    {
+      "name": "spider:parser",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/parser",
+      "file": "mirror/spiders/parser",
+      "size": 2367746
+    },
+    {
+      "name": "spider:pg-2.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/pg-2.jar",
+      "file": "mirror/spiders/pg-2.jar",
+      "size": 4742291
+    },
+    {
+      "name": "spider:pg-3.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/pg-3.jar",
+      "file": "mirror/spiders/pg-3.jar",
+      "size": 2564569
+    },
+    {
+      "name": "spider:pg.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/pg.jar",
+      "file": "mirror/spiders/pg.jar",
+      "size": 2684075
+    },
+    {
+      "name": "spider:pg2.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/pg2.jar",
+      "file": "mirror/spiders/pg2.jar",
+      "size": 2684075
+    },
+    {
+      "name": "spider:pro.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/pro.jar",
+      "file": "mirror/spiders/pro.jar",
+      "size": 1692136
+    },
+    {
+      "name": "spider:qist_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/qist_spider.jar",
+      "file": "mirror/spiders/qist_spider.jar",
+      "size": 1863956
+    },
+    {
+      "name": "spider:spider-10.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-10.jar",
+      "file": "mirror/spiders/spider-10.jar",
+      "size": 1835284
+    },
+    {
+      "name": "spider:spider-11.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-11.jar",
+      "file": "mirror/spiders/spider-11.jar",
+      "size": 504730
+    },
+    {
+      "name": "spider:spider-12.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-12.jar",
+      "file": "mirror/spiders/spider-12.jar",
+      "size": 1091830
+    },
+    {
+      "name": "spider:spider-13.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-13.jar",
+      "file": "mirror/spiders/spider-13.jar",
+      "size": 859641
+    },
+    {
+      "name": "spider:spider-14.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-14.jar",
+      "file": "mirror/spiders/spider-14.jar",
+      "size": 2820922
+    },
+    {
+      "name": "spider:spider-15.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-15.jar",
+      "file": "mirror/spiders/spider-15.jar",
+      "size": 1995151
+    },
+    {
+      "name": "spider:spider-16.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-16.jar",
+      "file": "mirror/spiders/spider-16.jar",
+      "size": 1552750
+    },
+    {
+      "name": "spider:spider-17.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-17.jar",
+      "file": "mirror/spiders/spider-17.jar",
+      "size": 1851658
+    },
+    {
+      "name": "spider:spider-18.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-18.jar",
+      "file": "mirror/spiders/spider-18.jar",
+      "size": 282076
+    },
+    {
+      "name": "spider:spider-19.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-19.jar",
+      "file": "mirror/spiders/spider-19.jar",
+      "size": 643345
+    },
+    {
+      "name": "spider:spider-2.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-2.jar",
+      "file": "mirror/spiders/spider-2.jar",
+      "size": 686571
+    },
+    {
+      "name": "spider:spider-20.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-20.jar",
+      "file": "mirror/spiders/spider-20.jar",
+      "size": 868767
+    },
+    {
+      "name": "spider:spider-3.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-3.jar",
+      "file": "mirror/spiders/spider-3.jar",
+      "size": 694376
+    },
+    {
+      "name": "spider:spider-4.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-4.jar",
+      "file": "mirror/spiders/spider-4.jar",
+      "size": 682686
+    },
+    {
+      "name": "spider:spider-5.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-5.jar",
+      "file": "mirror/spiders/spider-5.jar",
+      "size": 254293
+    },
+    {
+      "name": "spider:spider-6.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-6.jar",
+      "file": "mirror/spiders/spider-6.jar",
+      "size": 613670
+    },
+    {
+      "name": "spider:spider-7.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-7.jar",
+      "file": "mirror/spiders/spider-7.jar",
+      "size": 345326
+    },
+    {
+      "name": "spider:spider-8.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-8.jar",
+      "file": "mirror/spiders/spider-8.jar",
+      "size": 852598
+    },
+    {
+      "name": "spider:spider-9.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider-9.jar",
+      "file": "mirror/spiders/spider-9.jar",
+      "size": 1769748
+    },
+    {
+      "name": "spider:spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/spider.jar",
+      "file": "mirror/spiders/spider.jar",
+      "size": 25912
+    },
+    {
+      "name": "spider:sx.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/sx.jar",
+      "file": "mirror/spiders/sx.jar",
+      "size": 1339733
+    },
+    {
+      "name": "spider:top98_1.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/top98_1.jar",
+      "file": "mirror/spiders/top98_1.jar",
+      "size": 326140
+    },
+    {
+      "name": "spider:ttkx_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/ttkx_spider.jar",
+      "file": "mirror/spiders/ttkx_spider.jar",
+      "size": 2019727
+    },
+    {
+      "name": "spider:vox.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/vox.jar",
+      "file": "mirror/spiders/vox.jar",
+      "size": 875104
+    },
+    {
+      "name": "spider:wex_spider.jpg",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/wex_spider.jpg",
+      "file": "mirror/spiders/wex_spider.jpg",
+      "size": 959441
+    },
+    {
+      "name": "spider:xm_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/xm_spider.jar",
+      "file": "mirror/spiders/xm_spider.jar",
+      "size": 1250578
+    },
+    {
+      "name": "spider:xs_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/xs_spider.jar",
+      "file": "mirror/spiders/xs_spider.jar",
+      "size": 1863956
+    },
+    {
+      "name": "spider:xyq2_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/xyq2_spider.jar",
+      "file": "mirror/spiders/xyq2_spider.jar",
+      "size": 493982
+    },
+    {
+      "name": "spider:xyq_spider.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/xyq_spider.jar",
+      "file": "mirror/spiders/xyq_spider.jar",
+      "size": 493982
+    },
+    {
+      "name": "spider:ztha.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/ztha.jar",
+      "file": "mirror/spiders/ztha.jar",
+      "size": 1077806
+    },
+    {
+      "name": "spider:分享者0-2.zip",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/分享者0-2.zip",
+      "file": "mirror/spiders/分享者0-2.zip",
+      "size": 794770
+    },
+    {
+      "name": "spider:分享者0.zip",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/分享者0.zip",
+      "file": "mirror/spiders/分享者0.zip",
+      "size": 794768
+    },
+    {
+      "name": "spider:资源包1.jar",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/spiders/资源包1.jar",
+      "file": "mirror/spiders/资源包1.jar",
+      "size": 677128
+    }
+  ]
+}

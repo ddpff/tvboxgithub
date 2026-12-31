@@ -1,0 +1,362 @@
+// 本地镜像仓：引用 mirror/ 下全部接口快照；与 ns/主仓.json、ns/备份仓.json
+// 中的同名线路互为备份（一个走远端、一个走本地快照）。
+{
+  "urls": [
+    {
+      "name": "⚡DXAWI/Ray",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/DXAWIRay.json"
+    },
+    {
+      "name": "⚔️英雄",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/英雄.json"
+    },
+    {
+      "name": "🌟G神配置",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/G神配置.json"
+    },
+    {
+      "name": "🚀俊佬",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/俊佬.json"
+    },
+    {
+      "name": "😄天天开心",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/天天开心.json"
+    },
+    {
+      "name": "📦小盒子",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/小盒子.json"
+    },
+    {
+      "name": "🍚小米",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/小米.json"
+    },
+    {
+      "name": "🐟摸鱼4K",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/摸鱼儿.json"
+    },
+    {
+      "name": "🐠木鱼",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/木鱼.json"
+    },
+    {
+      "name": "👴老刘备",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/老刘备.json"
+    },
+    {
+      "name": "🐼肥猫",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/肥猫.json"
+    },
+    {
+      "name": "🌸香雅情",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/香雅情.json"
+    },
+    {
+      "name": "☁️高天流云",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高天流云.json"
+    },
+    {
+      "name": "☁️高天流云js",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高天流云js.json"
+    },
+    {
+      "name": "🌊潇洒",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/潇洒.json"
+    },
+    {
+      "name": "🌸香雅情-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/香雅情-2.json"
+    },
+    {
+      "name": "🍚饭太硬",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/饭太硬.json"
+    },
+    {
+      "name": "🍯分享001",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/分享001.json"
+    },
+    {
+      "name": "🎬高配置",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高配置.json"
+    },
+    {
+      "name": "🎬高配置-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高配置-2.json"
+    },
+    {
+      "name": "🎭短剧频道",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/短剧频道.json"
+    },
+    {
+      "name": "🎲非凡",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/非凡.json"
+    },
+    {
+      "name": "🐂Wex",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/Wex.json"
+    },
+    {
+      "name": "👍挺好",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/挺好.json"
+    },
+    {
+      "name": "👴老刘备(加速)",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/老刘备-2.json"
+    },
+    {
+      "name": "🧩JSM",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/JSM.json"
+    },
+    {
+      "name": "📺电视直播",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/TVLive.json"
+    },
+    {
+      "name": "☁️Clun",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/Clun.json"
+    },
+    {
+      "name": "☁️高天流云-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高天流云-2.json"
+    },
+    {
+      "name": "☁️高天流云XYQ",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高天流云XYQ.json"
+    },
+    {
+      "name": "🐟fish",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/fish.json"
+    },
+    {
+      "name": "🎁寳盒",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/寳盒.json"
+    },
+    {
+      "name": "📦盒子迷",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/盒子迷.json"
+    },
+    {
+      "name": "🏠健康家用",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/健康家用.json"
+    },
+    {
+      "name": "🐂王二小",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/王二小.json"
+    },
+    {
+      "name": "🐱FongMI",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/FongMI.json"
+    },
+    {
+      "name": "👴老刘备-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/老刘备-3.json"
+    },
+    {
+      "name": "💫心魔",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/心魔.json"
+    },
+    {
+      "name": "🅰️aowu",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/aowu.json"
+    },
+    {
+      "name": "🐱FongMI-0825",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/FongMI-0825.json"
+    },
+    {
+      "name": "🆗OK影视",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/OK影视.json"
+    },
+    {
+      "name": "🎮PG",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/PG.json"
+    },
+    {
+      "name": "📺iptv365直播",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/iptv365直播.json"
+    },
+    {
+      "name": "✨神仙",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/神仙.json"
+    },
+    {
+      "name": "🎬动漫频道",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/动漫频道.json"
+    },
+    {
+      "name": "🎐南风",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/南风.json"
+    },
+    {
+      "name": "🌤️天微",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/天微.json"
+    },
+    {
+      "name": "🐯小虎斑",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/小虎斑.json"
+    },
+    {
+      "name": "🧒少儿频道",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/少儿频道.json"
+    },
+    {
+      "name": "🎭戏曲音乐",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/戏曲音乐.json"
+    },
+    {
+      "name": "🌙月光",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/月光.json"
+    },
+    {
+      "name": "🎤欧歌",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/欧歌.json"
+    },
+    {
+      "name": "🆓白嫖",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/白嫖.json"
+    },
+    {
+      "name": "🎭短剧频道-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/短剧频道-2.json"
+    },
+    {
+      "name": "🚫请勿贩卖",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/请勿贩卖.json"
+    },
+    {
+      "name": "🔥骚零",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/骚零.json"
+    },
+    {
+      "name": "📡HG",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/HG.json"
+    },
+    {
+      "name": "🌷菜妮丝",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/菜妮丝.json"
+    },
+    {
+      "name": "🌾东篱",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/东篱.json"
+    },
+    {
+      "name": "🍎苹果CMS",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/苹果CMS.json"
+    },
+    {
+      "name": "🎬动漫城",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/动漫城.json"
+    },
+    {
+      "name": "🐟小鱼干",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/小鱼干.json"
+    },
+    {
+      "name": "🐲L佬",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/L佬.json"
+    },
+    {
+      "name": "💖真心",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/真心.json"
+    },
+    {
+      "name": "🐯小脑斧",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/小脑斧.json"
+    },
+    {
+      "name": "💾网盘",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/网盘.json"
+    },
+    {
+      "name": "🌸香雅情-3",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/香雅情-3.json"
+    },
+    {
+      "name": "🍚小米-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/小米-2.json"
+    },
+    {
+      "name": "🍚饭太硬-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/饭太硬-2.json"
+    },
+    {
+      "name": "🎬动漫频道-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/动漫频道-2.json"
+    },
+    {
+      "name": "🐼肥猫-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/肥猫-2.json"
+    },
+    {
+      "name": "💫心魔-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/心魔-2.json"
+    },
+    {
+      "name": "🧒少儿频道-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/少儿频道-2.json"
+    },
+    {
+      "name": "🐂Wex-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/Wex-2.json"
+    },
+    {
+      "name": "🐱FongMI-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/FongMI-2.json"
+    },
+    {
+      "name": "☁️高天流云js-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高天流云js-2.json"
+    },
+    {
+      "name": "☁️高天流云XYQ-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高天流云XYQ-2.json"
+    },
+    {
+      "name": "☁️高天流云js-3",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/高天流云js-3.json"
+    },
+    {
+      "name": "🌸yydfys",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/yydfys.json"
+    },
+    {
+      "name": "🍚饭太硬-3",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/饭太硬-3.json"
+    },
+    {
+      "name": "🧩JSM-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/JSM-2.json"
+    },
+    {
+      "name": "🌊潇洒-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/潇洒-2.json"
+    },
+    {
+      "name": "🌊潇洒-3",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/潇洒-3.json"
+    },
+    {
+      "name": "🌸香雅情-4",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/香雅情-4.json"
+    },
+    {
+      "name": "🍚饭太硬-4",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/饭太硬-4.json"
+    },
+    {
+      "name": "🍯分享001-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/分享001-2.json"
+    },
+    {
+      "name": "🐂王二小-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/王二小-2.json"
+    },
+    {
+      "name": "🐼肥猫-3",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/肥猫-3.json"
+    },
+    {
+      "name": "🌷菜妮丝-2",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/菜妮丝-2.json"
+    }
+  ]
+}

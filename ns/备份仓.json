@@ -1,0 +1,129 @@
+// 备份仓：三个备份仓合并而来。主仓各频道的其余源，-2/-3 标识。
+{
+  "urls": [
+    {
+      "name": "☁️高天流云js",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "🌸香雅情",
+      "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+    },
+    {
+      "name": "🌸香雅情-2",
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+    },
+    {
+      "name": "🍚小米",
+      "url": "http://xhztv.top/dc/小米/api.json"
+    },
+    {
+      "name": "🍚饭太硬",
+      "url": "http://xhztv.top/dc/饭太硬/api.json"
+    },
+    {
+      "name": "🎬动漫频道",
+      "url": "http://xhztv.top/dc/动漫频道/api.json"
+    },
+    {
+      "name": "🎬高配置",
+      "url": "https://raw.giteeusercontent.com/gaoops404/tvbox-config/raw/main/tvbox.json"
+    },
+    {
+      "name": "🐂王二小",
+      "url": "https://9280.kstore.vip/newwex.json"
+    },
+    {
+      "name": "🐟摸鱼4K",
+      "url": "http://xhztv.top/dc/摸鱼儿/api.json"
+    },
+    {
+      "name": "🐼肥猫",
+      "url": "http://xhztv.top/dc/肥猫/api.json"
+    },
+    {
+      "name": "🐼肥猫-2",
+      "url": "http://肥猫.net/tv"
+    },
+    {
+      "name": "👴老刘备",
+      "url": "https://raw.liucn.cc/box/m.json"
+    },
+    {
+      "name": "💫心魔",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+    },
+    {
+      "name": "🧒少儿频道",
+      "url": "http://xhztv.top/dc/少儿频道/api.json"
+    },
+    {
+      "name": "🐂Wex",
+      "url": "https://9280.kstore.space/wex.json"
+    },
+    {
+      "name": "🐱FongMI",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json"
+    },
+    {
+      "name": "☁️高天流云js-2",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "☁️高天流云XYQ",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json"
+    },
+    {
+      "name": "☁️高天流云js-3",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "🌸yydfys",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json"
+    },
+    {
+      "name": "🍚饭太硬-2",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/fty.json"
+    },
+    {
+      "name": "🧩JSM",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+    },
+    {
+      "name": "🌊潇洒",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json"
+    },
+    {
+      "name": "☁️高天流云",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "🌊潇洒-2",
+      "url": "https://play.iptv365.org/潇洒/api.json"
+    },
+    {
+      "name": "🌸香雅情-3",
+      "url": "https://play.iptv365.org/香雅情/api.json"
+    },
+    {
+      "name": "🍚饭太硬-3",
+      "url": "https://play.iptv365.org/饭太硬/api.json"
+    },
+    {
+      "name": "🍯分享001",
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json"
+    },
+    {
+      "name": "🐂王二小-2",
+      "url": "https://play.iptv365.org/王二小/api.json"
+    },
+    {
+      "name": "🐼肥猫-3",
+      "url": "https://play.iptv365.org/肥猫/api.json"
+    },
+    {
+      "name": "🌷菜妮丝",
+      "url": "http://liucn.cc/box/dc/lns/lns.json"
+    }
+  ]
+}

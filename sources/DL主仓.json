@@ -1,0 +1,172 @@
+{
+  "urls": [
+    {
+      "name": "️OK影视",
+      "url": "https://play.iptv365.org/OK/api.json"
+    },
+    {
+      "name": "🎮PG",
+      "url": "https://play.iptv365.org/PG/api.json"
+    },
+    {
+      "name": "📺iptv365直播",
+      "url": "https://play.iptv365.org/iptv365/api.json"
+    },
+    {
+      "name": "☁️Clun",
+      "url": "https://clun.top/box.json"
+    },
+    {
+      "name": "☁️高天流云",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "✨神仙",
+      "url": "http://xhztv.top/dc/神仙/api.json"
+    },
+    {
+      "name": "🏠健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+    },
+    {
+      "name": "🎬动漫频道",
+      "url": "https://play.iptv365.org/动漫频道/api.json"
+    },
+    {
+      "name": "🎐南风",
+      "url": "https://play.iptv365.org/南风/api.json"
+    },
+    {
+      "name": "🌤️天微",
+      "url": "https://play.iptv365.org/天微/api.json"
+    },
+    {
+      "name": "寳盒",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
+    },
+    {
+      "name": "🐯小虎斑",
+      "url": "https://play.iptv365.org/小虎斑/api.json"
+    },
+    {
+      "name": "🧒少儿频道",
+      "url": "https://play.iptv365.org/少儿频道/api.json"
+    },
+    {
+      "name": "🎭戏曲音乐",
+      "url": "https://play.iptv365.org/戏曲音乐/api.json"
+    },
+    {
+      "name": "👍挺好",
+      "url": "https://ztha.top/TVBox/thdjk.json"
+    },
+    {
+      "name": "🌙月光",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json"
+    },
+    {
+      "name": "🎤欧歌",
+      "url": "https://play.iptv365.org/欧歌/api.json"
+    },
+    {
+      "name": "🌊潇洒",
+      "url": "https://play.iptv365.org/潇洒/api.json"
+    },
+    {
+      "name": "🆓白嫖",
+      "url": "https://play.iptv365.org/白嫖/api.json"
+    },
+    {
+      "name": "🎬短剧频道",
+      "url": "https://play.iptv365.org/短剧频道/api.json"
+    },
+    {
+      "name": "🚫请勿贩卖",
+      "url": "http://zhangqun1818.serv00.net/zq/api.json"
+    },
+    {
+      "name": "🔥骚零",
+      "url": "https://play.iptv365.org/骚零/api.json"
+    },
+    {
+      "name": "HG",
+      "url": "https://api.hgyx.vip/hgyx.json"
+    },
+    {
+      "name": "🌷菜妮丝",
+      "url": "https://play.iptv365.org/菜妮丝/api.json"
+    },
+    {
+      "name": "🌸香雅情",
+      "url": "https://play.iptv365.org/香雅情/api.json"
+    },
+    {
+      "name": "🌾东篱",
+      "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json"
+    },
+    {
+      "name": "🍎苹果CMS",
+      "url": "https://pastebin.com/raw/gtbKvnE1"
+    },
+    {
+      "name": "🍚小米",
+      "url": "https://play.iptv365.org/小米/api.json"
+    },
+    {
+      "name": "🍚饭太硬",
+      "url": "https://play.iptv365.org/饭太硬/api.json"
+    },
+    {
+      "name": "🍯分享001",
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json"
+    },
+    {
+      "name": "🎬动漫城",
+      "url": "https://www.yingm.cc/dm/dm.json"
+    },
+    {
+      "name": "🐂王二小",
+      "url": "https://play.iptv365.org/王二小/api.json"
+    },
+    {
+      "name": "🐟小鱼干",
+      "url": "http://xhztv.top/dc/小鱼干/api.json"
+    },
+    {
+      "name": "🐟摸鱼4K",
+      "url": "https://play.iptv365.org/摸鱼儿/api.json"
+    },
+    {
+      "name": "🐲L佬",
+      "url": "https://android.lushunming.qzz.io/json/index.json"
+    },
+    {
+      "name": "🐼肥猫",
+      "url": "https://play.iptv365.org/肥猫/api.json"
+    },
+    {
+      "name": "💖真心",
+      "url": "https://www.252035.xyz/z/FongMi.json"
+    },
+    {
+      "name": "💫心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+    },
+    {
+      "name": "📦小盒子",
+      "url": "http://xhztv.top/xhz"
+    },
+    {
+      "name": "😄天天开心",
+      "url": "https://play.iptv365.org/天天开心/api.json"
+    },
+    {
+      "name": "🚀俊佬",
+      "url": "http://home.jundie.top:81/top98.json"
+    },
+    {
+      "name": "📺电视直播",
+      "url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/ddppff/tvbox/raw/master/mirror/TVLive.json"
+    }
+  ]
+}
